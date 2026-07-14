@@ -1,0 +1,39 @@
+# Codex CLI run artifacts
+.codex_runs/
+
+# Dependencies
+node_modules/
+
+# Build outputs
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tooling (Android SDK, JDK, etc.)
+.tooling/
+
+# PDF source files
+pdf/
+
+# Deliverables
+deliverables/
+
+# Distribution
+dist/
+
+# Extracted data
+extracted/
+
+# Environment
+.env
+.env.local
